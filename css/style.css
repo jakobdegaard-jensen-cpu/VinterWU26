@@ -1,31 +1,69 @@
+*{
+    text-align: center;
+    flex-wrap: wrap;
+    overflow-wrap: anywhere;
+}
+
 body {
 background-color: #50BE6E;
+margin: 0%;
+padding: 0%;
+box-sizing:border-box ;
 }
- div{
+
+#wrapper{
 display: grid;
-grid-template-columns: 15% 1fr 1fr 1fr;
+min-height: 100vh;
+grid-template-columns: 12% 22% 1fr 1fr;
+grid-template-rows: 20vh 1fr;
 gap: 10px;
 margin: 20px;
 
 grid-template-areas: 
-"he he"
-"as nav"
-"as sec1 sec2 sec3.";
+"he nav nav nav"
+"aside section1 section2 section3"
+;
+}
+p{
+    padding: 10px;
+}
+
+
+
+header{
+    grid-area: he;
+    background-color: rgb(156, 26, 26);
+    border-radius: 10px;
 
 }
-header{
-    grid-area: he he;
-    background-color: rgb(156, 26, 26);
-    height: 1fr;
-    border-width:1fr;
+
+.nav2{
+    grid-area: nav;
+    background-color: rgb(247, 247, 247);
+    border-radius: 10px;
 }
-nav{
-    grid-area: as nav;
+
+.nav1{
+    grid-area: aside;
     color: blue;
     background-color: blueviolet;
+    border-radius: 10px;
 }
-nav2{
-    grid-area: as sec1 sec2 sec3;
-    color: azure;
-    background-color: bisque;
+
+.section1{
+    grid-area: section1;
+    background-color: aquamarine;
+    border-radius: 10px;
+}
+
+.section2{
+    grid-area: section2;
+    background-color: rgb(34, 145, 108);
+    border-radius: 10px;
+}
+
+.section3{
+    grid-area: section3;
+    background-color: rgb(255, 12, 56);
+    border-radius: 10px;
 }
